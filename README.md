@@ -96,99 +96,159 @@ Acuity uses JSON format to describe a neural-network model, and we provide an [o
  - [BERTBase][] ([OriginModel][OriginBERTBase])
  - [ViT][] ([OriginModel][OriginViT])
  - [Swin-Transformer][] ([OriginModel][OriginSwin-Transformer])
-
+ - [ALBERT][]
+ - [DINOv2][]
+ - [DINOv3][]
+ - [EVA-02][]
+ - [Chinese-CLIP][]
 ### Large Language Model
- - **LLM-Chat**
-   - **Qwen**
+
+#### LLM-Chat
+ - **DeepSeek**
+   - [DeepSeek-R1-Distill-Qwen-1.5B][]
+   - [DeepSeek-R1-Distill-Qwen-7B][]
+   - [DeepSeek-R1-Distill-Llama-8B][]
+ - **Gemma**
+   - Gemma 2
+     - [gemma-2-2b-it][]
+   - Gemma 3
+     - [gemma-3-270m-it][]
+     - [gemma-3-1b-it][]
+     - [gemma-3-1b-it-qat-q4_0-gguf][]
+     - [gemma3-12B][]
+     - [gemma3-27B][]
+   - Gemma 4
+     - [gemma4-E2B][]
+     - [gemma4-E4B][]
+     - [gemma4-26B-A4B][]
+     - [gemma4-31B][]
+ - **GLM**
+   - [chatglm3-6b][]
+   - [GLM-Edge-1.5B][]
+   - [GLM-Edge-4B][]
+ - **Google-T5**
+   - [T5-small][]
+   - [t5-base][]
+   - [t5-large][]
+   - [flan-t5][]
+ - **Granite (IBM)** (MoE)
+   - [granite-3.1-1b-a400m-base][]
+ - **Hunyuan**
+   - [Hunyuan-1.8B-Instruct][]
+   - [Hunyuan-4B-Instruct][]
+   - [Hunyuan-7B-Instruct][]
+ - **LLaMa**
+   - [TinyLlama-1.1B-intermediate-step-1431k-3T][]
+   - [Llama-2-7b-hf][]
+   - [Llama-2-7b-chat-hf][]
+   - [Llama-3.1-8B][]
+   - [Llama3.2-1B-Instruct][]
+   - [Llama-3.2-3B][]
+ - **MiniCPM**
+   - [MiniCPM-1B-sft-bf16][]
+   - [MiniCPM4-0.5B][]
+   - [MiniCPM5-1B][]
+ - **PHI**
+   - [phi-2][]
+   - [Phi-3-mini-4k-instruct][]
+   - [Phi-3.5][]
+   - [Phi-4][]
+ - **Qwen**
+   - Qwen1.5
      - [Qwen1.5-0.5B][]
      - [Qwen1.5-1.8B-Chat][]
-	 - [Qwen2-1.5B-Instruct][]
+   - Qwen2
+     - [Qwen2-1.5B-Instruct][]
+   - Qwen2.5
      - [Qwen2.5-0.5B-Instruct][]
-	 - [Qwen2.5-0.5B-Instruct-GPTQ-Int4][]
-	 - [Qwen2.5-0.5B-Instruct-Q4_0-GGUF][]
+     - [Qwen2.5-0.5B-Instruct-GPTQ-Int4][]
+     - [Qwen2.5-0.5B-Instruct-Q4_0-GGUF][]
      - [Qwen2.5-1.5B-Instruct][]
-	 - [Qwen2.5-3B][]
+     - [Qwen2.5-3B][]
      - [Qwen2.5-3B-Instruct][]
-	 - [Qwen2.5-3B-Instruct-GPTQ-Int8][]
-	 - [Qwen2.5-7B-Instruct][]
+     - [Qwen2.5-3B-Instruct-GPTQ-Int8][]
+     - [Qwen2.5-7B-Instruct][]
+   - Qwen3
      - [Qwen3-0.6B][]
-	 - [Qwen3-0.6B-Base][]
-	 - [Qwen3-0.6B-GPTQ-Int8][]
-	 - [Qwen3-1.7B-Base][]
-	 - [Qwen3-1.7B-GPTQ-Int8][]
-	 - [Qwen3-4B][]
-	 - [Qwen3-8B][]
-   - **MiniCPM**
-     - [MiniCPM-1B-sft-bf16][]
-     - [MiniCPM4-0.5B][]
-     - [MiniCPM5-1B][]
-   - **LLaMa**
-     - [TinyLlama-1.1B-intermediate-step-1431k-3T][]
-	 - [Llama-2-7b-hf][]
-     - [Llama-2-7b-chat-hf][]
-	 - [Llama-3.2-3B][]
-     - [Llama3.2-1B-Instruct][]
-   - **DeepSeek**
-     - [DeepSeek-R1-Distill-Qwen-1.5B][]
-	 - [DeepSeek-R1-Distill-Qwen-7B][]
-     - [DeepSeek-R1-Distill-Llama-8B][]
-   - **GLM**
-     - [chatglm3-6b][]
-   - **PHI**
-     - [phi-2][]
-     - [Phi-3-mini-4k-instruct][]
-   - **Gemma**
-     - [gemma-2-2b-it][]
-     - [gemma-3-1b-it][]
-	 - [gemma-3-1b-it-qat-q4_0-gguf][]
-     - [gemma-3-270m-it][]
-   - **Google-T5**
-	 - [T5-small][]
- - **Audio to Text**
-   - **Whisper**
-     - [whisper-base][]
-     - [whisper-small][]
-     - [whisper-tiny][]
-     - [whisper-large-v3-turbo][]
- - **VLM**
-   - **Llava**
-     - [llava-1.5-7b-hf][]
-   - **InternVL**
-     - [InternVL3-1B][]
-     - [InternVL3.5-1B][]
-	 - [InternVL3-8B][]
-   - **FastVLM**
-     - [FastVLM-0.5B][]
-   - **Gemma**
-     - [gemma-3-4b-it][]
-   - **Qwen**
+     - [Qwen3-0.6B-Base][]
+     - [Qwen3-0.6B-GPTQ-Int8][]
+     - [Qwen3-1.7B-Base][]
+     - [Qwen3-1.7B-GPTQ-Int8][]
+     - [Qwen3-4B][]
+     - [Qwen3-8B][]
+     - [Qwen3-14B][]
+     - [Qwen3-32B][]
+   - Qwen3-MoE
+     - [Qwen3-35B-A3B][]
+     - [Qwen3-122B][]
+     - [Qwen3-397B][]
+   - Qwen3.6
+     - [Qwen3.6-35B-A3B][]
+     - [Qwen3.6-27B][]
+ - **Youtu**
+   - [Youtu-LLM-2B][]
+
+#### VLM
+ - **FastVLM**
+   - [FastVLM-0.5B][]
+ - **Gemma**
+   - [gemma-3-4b-it][]
+ - **GR00T (NVIDIA)** (VLA)
+   - [GR00T-N1-2B][]
+ - **InternVL**
+   - [InternVL2.5-8B][]
+   - [InternVL3-1B][]
+   - [InternVL3-8B][]
+   - [InternVL3.5-1B][]
+ - **Llava**
+   - [llava-1.5-7b-hf][]
+ - **OpenVLA** (VLA)
+   - [openvla-7b][]
+ - **Qwen**
+   - Qwen2-VL
+     - [Qwen2-VL-2B][]
+     - [Qwen2-VL-7B][]
+   - Qwen2.5-VL
      - [Qwen2.5-VL-3B-Instruct][]
-	 - [Qwen2.5-VL-7B-Instruct][]
-	 - [Qwen3-VL-2B-Instruct][]
-   - **OpenVLA**
-     - [openvla-7b][]
-   - **Qwen3.5**
+     - [Qwen2.5-VL-7B-Instruct][]
+   - Qwen3-VL
+     - [Qwen3-VL-2B-Instruct][]
+     - [Qwen3-VL-4B-Instruct][]
+     - [Qwen3-VL-8B-Instruct][]
+   - Qwen3.5
      - [Qwen3.5-0.8B][]
      - [Qwen3.5-2B][]
- - **TTS**
-   - **OuteTTS**
-     - [Llama-OuteTTS-1.0-1B][]
-  - **Text-To-Image**
-    - **SD**
-      - [stable-diffusion-xl-base-1.0][]
-  - **Translation**
-    - **Gemma**
-      - [GemmaX2-28-2B-v0.1][]
-  - **RAG**
-    - **EmbeddingGemma**
-      - [embeddinggemma-300m][]
-  - **MOE**
-    - **IBM-granite**
-      - [granite-3.1-1b-a400m-base][]
-  - **OCR**
-    - **PaddleOCR**
-      - [PaddleOCR-VL-1.5][]
 
+#### OCR
+ - **PaddleOCR**
+   - [PaddleOCR-VL-1.5][]
+
+#### Audio to Text
+ - **Qwen**
+   - [Qwen2.5-Omni-7B (Speech)][]
+ - **Whisper**
+   - [whisper-tiny][]
+   - [whisper-base][]
+   - [whisper-small][]
+   - [whisper-large-v3-turbo][]
+
+#### TTS
+ - **OuteTTS**
+   - [Llama-OuteTTS-1.0-1B][]
+ - **Qwen**
+   - [Qwen3-TTS-0.6B][]
+
+#### Text-To-Image
+ - **SD**
+   - [stable-diffusion-xl-base-1.0][]
+
+#### Translation
+ - **Gemma**
+   - [GemmaX2-28-2B-v0.1][]
+
+#### RAG
+ - **EmbeddingGemma**
+   - [embeddinggemma-300m][]
 
 ## About Acuity
 
@@ -381,6 +441,7 @@ Runtime software stack support
 [OriginBERTBase]: https://storage.googleapis.com/bert_models/2020_02_20/uncased_L-12_H-768_A-12.zip
 [OriginViT]: https://github.com/google-research/vision_transformer
 [OriginSwin-Transformer]: https://github.com/microsoft/Swin-Transformer
+
 [Qwen1.5-0.5B]: https://huggingface.co/Qwen/Qwen1.5-0.5B
 [Qwen1.5-1.8B-Chat]: https://huggingface.co/Qwen/Qwen1.5-1.8B-Chat
 [Qwen2-1.5B-Instruct]: https://huggingface.co/Qwen/Qwen2-1.5B-Instruct
@@ -440,3 +501,42 @@ Runtime software stack support
 [granite-3.1-1b-a400m-base]: https://huggingface.co/ibm-granite/granite-3.1-1b-a400m-base
 [PaddleOCR-VL-1.5]: https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.5
 [MiniCPM5-1B]: https://huggingface.co/openbmb/MiniCPM5-1B
+[ALBERT]: https://huggingface.co/albert/albert-base-v2
+[DINOv2]: https://huggingface.co/facebook/dinov2-base
+[DINOv3]: https://huggingface.co/facebook/dinov3-vits16-pretrain-lvd1689m
+[EVA-02 Chinese-CLIP]: https://huggingface.co/QuanSun/EVA-CLIP
+[Qwen3-14B]: https://huggingface.co/Qwen/Qwen3-14B
+[Qwen3-32B]: https://huggingface.co/Qwen/Qwen3-32B
+[Qwen3-35B-A3B]: https://huggingface.co/Qwen/Qwen3.5-35B-A3B
+[Qwen3-122B]: https://huggingface.co/Qwen/Qwen3.5-122B-A10B
+[Qwen3-397B]: https://huggingface.co/Qwen/Qwen3.5-397B-A17B
+[Qwen3.6-35B-A3B]: https://huggingface.co/Qwen/Qwen3.6-35B-A3B
+[Qwen3.6-27B]: https://huggingface.co/Qwen/Qwen3.6-27B
+[Llama-3.1-8B]: https://huggingface.co/meta-llama/Llama-3.1-8B
+[GLM-Edge-1.5B]: https://huggingface.co/zai-org/glm-edge-1.5b-chat
+[GLM-Edge-4B]: https://huggingface.co/zai-org/glm-edge-4b-chat
+[Hunyuan-1.8B-Instruct]: https://huggingface.co/tencent/Hunyuan-1.8B-Instruct
+[Hunyuan-4B-Instruct]: https://huggingface.co/tencent/Hunyuan-4B-Instruct
+[Hunyuan-7B-Instruct]: https://huggingface.co/tencent/Hunyuan-7B-Instruct
+[Phi-3.5]: https://huggingface.co/microsoft/Phi-3.5-mini-instruct
+[Phi-4]: https://huggingface.co/microsoft/phi-4
+[gemma3-12B]: https://huggingface.co/google/gemma-3-12b-it
+[gemma3-27B]: https://huggingface.co/google/gemma-3-27b-it
+[gemma4-E2B]: https://huggingface.co/google/gemma-4-E2B
+[gemma4-E4B]: https://huggingface.co/google/gemma-4-E4B
+[gemma4-26B-A4B]: https://huggingface.co/google/gemma-4-26B-A4B
+[gemma4-31B]: https://huggingface.co/google/gemma-4-31B-it
+[t5-base]: https://huggingface.co/google-t5/t5-base
+[t5-large]: https://huggingface.co/google-t5/t5-large
+[flan-t5]: https://huggingface.co/google/flan-t5-base
+[Youtu-LLM-2B]: https://huggingface.co/tencent/Youtu-LLM-2B
+[Qwen2-VL-2B]: https://huggingface.co/Qwen/Qwen2-VL-2B
+[Qwen2-VL-7B]: https://huggingface.co/Qwen/Qwen2-VL-7B
+[Qwen3-VL-4B-Instruct]: https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct
+[Qwen3-VL-8B-Instruct]: https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct
+[GR00T-N1-2B]: https://huggingface.co/nvidia/GR00T-N1-2B
+[Qwen3-TTS-0.6B]: https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base
+[Qwen2.5-Omni-7B (Speech)]: https://huggingface.co/Qwen/Qwen2.5-Omni-7B
+[InternVL2.5-8B]: https://huggingface.co/OpenGVLab/InternVL2_5-8B
+[EVA-02]: https://huggingface.co/timm/eva02_base_patch14_224.mim_in22k
+[Chinese-CLIP]: https://huggingface.co/OFA-Sys/chinese-clip-vit-base-patch16
